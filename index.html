@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#101820">
+  <title>Metal Sundalo: Pinoy Edition</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">MS</span><span>METAL <b>SUNDALO</b><small> PINOY EDITION</small></span></div>
+      <div class="top-meta">FIELD OPERATIONS <span class="live-dot"></span></div>
+    </header>
+
+    <main>
+      <section id="menu-screen" class="screen menu-screen">
+        <div class="hero-copy">
+          <div class="eyebrow">REPUBLIC DEFENSE INITIATIVE</div>
+          <h1>METAL<br><span>SUNDALO</span></h1>
+          <p class="subtitle">A Filipino 2D action adventure.</p>
+          <p class="intro">Choose your operative. Defend the islands. Make every mission count.</p>
+          <div class="menu-actions">
+            <button class="primary" id="campaign-btn">START CAMPAIGN <span>▶</span></button>
+            <button class="secondary" id="survival-btn">SURVIVAL MODE</button>
+            <button class="text-btn" id="how-btn">HOW TO PLAY</button>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Illustrated fictional Filipino field operative">
+          <div class="sun-halo"></div><div class="hero-building b1"></div><div class="hero-building b2"></div>
+          <div class="hero-ground"></div>
+          <div class="hero-figure"><div class="hero-head"></div><div class="hero-body"></div><div class="hero-arm"></div><div class="hero-rifle"></div><div class="hero-leg l1"></div><div class="hero-leg l2"></div></div>
+          <div class="hero-caption">OPERATIVE 01 <b>“KAPITAN”</b></div>
+        </div>
+        <div class="menu-footer"><span>© METAL SUNDALO PROJECT</span><span>FICTIONAL CHARACTERS · FICTIONAL CONFLICT</span></div>
+      </section>
+
+      <section id="select-screen" class="screen hidden">
+        <div class="section-heading"><div class="eyebrow">PERSONNEL FILES</div><h2>SELECT YOUR OPERATIVE</h2><p>Each operative has a different field specialty.</p></div>
+        <div id="character-grid" class="character-grid"></div>
+        <div class="screen-actions"><button class="secondary" id="back-menu">BACK</button><button class="primary" id="deploy-btn">DEPLOY OPERATIVE ▶</button></div>
+      </section>
+
+      <section id="game-screen" class="screen game-screen hidden">
+        <div class="game-hud">
+          <div class="hud-left"><div class="hud-label">OPERATIVE</div><b id="hud-name">KAPITAN</b><div class="health-track"><div id="health-fill"></div></div></div>
+          <div class="hud-center"><div class="hud-label" id="mode-label">CAMPAIGN · MISSION 01</div><b id="mission-name">MANILA OUTSKIRTS</b></div>
+          <div class="hud-right"><div class="hud-label">SCORE</div><b id="score">000000</b><div class="hud-label">COINS <span id="coins">0</span></div></div>
+        </div>
+        <div id="game-wrap"><div id="game-container"></div>
+          <div id="game-overlay" class="game-overlay hidden">
+            <div class="overlay-card"><div class="eyebrow" id="overlay-eyebrow">MISSION REPORT</div><h2 id="overlay-title">MISSION COMPLETE</h2><p id="overlay-text"></p><div class="overlay-actions"><button class="secondary" id="overlay-menu">MAIN MENU</button><button class="primary" id="overlay-next">NEXT MISSION ▶</button></div></div>
+          </div>
+        </div>
+        <div class="game-bottom"><span>PC: A/D or ←/→ MOVE · W/↑/SPACE JUMP · J SHOOT · K GRENADE</span><button id="pause-btn" class="pause-btn">Ⅱ PAUSE</button></div>
+        <div class="touch-controls">
+          <div class="touch-move"><button data-key="left">◀</button><button data-key="right">▶</button></div>
+          <div class="touch-action"><button data-key="jump">JUMP</button><button data-key="shoot">FIRE</button><button data-key="grenade">GRENADE</button></div>
+        </div>
+      </section>
+
+      <section id="help-screen" class="screen hidden">
+        <div class="section-heading"><div class="eyebrow">FIELD MANUAL</div><h2>HOW TO PLAY</h2></div>
+        <div class="help-grid">
+          <article><h3>MOVE</h3><p>Use A/D or the arrow keys. On mobile, use the left-side controls.</p></article>
+          <article><h3>JUMP</h3><p>Press W, ↑, or SPACE. Tap JUMP on mobile to leap over obstacles.</p></article>
+          <article><h3>FIRE</h3><p>Press J or tap FIRE to shoot toward the direction you're facing.</p></article>
+          <article><h3>GRENADE</h3><p>Press K or tap GRENADE to throw an explosive with a short fuse.</p></article>
+          <article><h3>CAMPAIGN</h3><p>Clear each mission, collect field supplies, and reach the extraction zone.</p></article>
+          <article><h3>SURVIVAL</h3><p>Stay alive against increasingly frequent enemy waves and build your score.</p></article>
+        </div>
+        <button class="secondary" id="help-back">BACK TO MENU</button>
+      </section>
+    </main>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
